@@ -1,0 +1,22 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Temporary logs
+push_*.txt
+*.log
+
+# Editor
+.vscode/

@@ -1,0 +1,244 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "name": "DEWA Climate Change Report 2021",
+      "publisher": "Dubai Electricity and Water Authority (official)",
+      "type": "official",
+      "year": 2021,
+      "url": "https://www.dewa.gov.ae/-/media/Files/Sustainability-week/DEWA_Climate-Change-Report_2021_EN.ashx",
+      "retrieved": "2026-12-03",
+      "how_checked": "Text shown in a search-result excerpt of the official file: 'Carbon Intensity for Electricity is 0.4041 tCO2e/MWh'. Full PDF not downloaded."
+    },
+    {
+      "id": "S2",
+      "name": "Climatiq: DEWA electricity supplied from grid (2020)",
+      "publisher": "Climatiq (mirror of the DEWA figure)",
+      "type": "secondary",
+      "year": 2020,
+      "url": "https://www.climatiq.io/data/emission-factor/1cb8a796-eb19-44e9-b928-508b057eb78e",
+      "retrieved": "2026-12-03",
+      "how_checked": "Search-result excerpt: 0.4041 kgCO2e/kWh, published by DEWA 2020. Used only as a cross-check."
+    },
+    {
+      "id": "S3",
+      "name": "DEWA Sustainability Report 2025",
+      "publisher": "Dubai Electricity and Water Authority (official)",
+      "type": "official",
+      "year": 2025,
+      "url": "https://www.dewa.gov.ae/-/media/Files/Sustainability/Sustainability_Report_English_2025.ashx",
+      "retrieved": "2026-12-04",
+      "how_checked": "Report text read online: 'Carbon intensity based on Grid Emission Factor for Electricity: 0.3833 tCO2e/MWh'. Save a copy in data/original/."
+    },
+    {
+      "id": "S4",
+      "name": "DEWA Slab Tariff page",
+      "publisher": "Dubai Electricity and Water Authority (official)",
+      "type": "official",
+      "year": null,
+      "url": "https://dewa.gov.ae/en/consumer/billing/slab-tariff",
+      "retrieved": "2026-12-03",
+      "how_checked": "Search-result excerpt of the official page: Residential/Commercial 0-2000 kWh = 0.230 and 2001-4000 kWh = 0.280 (D/kWh). Page is undated; full page could not be fetched."
+    },
+    {
+      "id": "S5",
+      "name": "Executive Council Resolution No. (16) of 2011 approving the electricity and water tariff in Dubai",
+      "publisher": "Government of Dubai legislation portal (official)",
+      "type": "official_legal",
+      "year": 2011,
+      "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2011/Executive%20Council%20Resolution%20No.%20(16)%20of%202011.pdf",
+      "retrieved": "2026-12-03",
+      "how_checked": "Search-result excerpt of the Industrial water tariff schedule (3.5 / 4.0 / 4.6 fils per gallon). 2011 text; later amendments not checked."
+    },
+    {
+      "id": "S6",
+      "name": "UAE Government portal: Value Added Tax (VAT)",
+      "publisher": "u.ae (official)",
+      "type": "official",
+      "year": null,
+      "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat",
+      "retrieved": "2026-12-03",
+      "how_checked": "Search-result excerpt: VAT introduced 1 January 2018; the rate of VAT is 5 per cent."
+    },
+    {
+      "id": "S7",
+      "name": "UAE Ministry of Finance: Value Added Tax",
+      "publisher": "Ministry of Finance (official)",
+      "type": "official",
+      "year": null,
+      "url": "https://mof.gov.ae/en/public-finance/tax/vat/",
+      "retrieved": "2026-12-03",
+      "how_checked": "Search-result excerpt: VAT introduced across the UAE on 1 January 2018 at a standard rate of 5%."
+    },
+    {
+      "id": "S8",
+      "name": "Dubai Media Office: Dubai Municipality completes the Dubai Waste Management Centre",
+      "publisher": "Government of Dubai Media Office (official)",
+      "type": "official",
+      "year": 2022,
+      "url": "https://www.mediaoffice.ae/en/news/2022/September/12-09/Dubai-Municipality-completes",
+      "retrieved": "2026-12-03",
+      "how_checked": "Search-result excerpt: five treatment lines, capacity 5,666 tonnes of solid municipal waste per day."
+    },
+    {
+      "id": "S9",
+      "name": "Dubai Municipality: Pioneering awards page",
+      "publisher": "Dubai Municipality (official)",
+      "type": "official",
+      "year": 2024,
+      "url": "https://www.dm.gov.ae/about-dubai-municipality/pioneering-awards/",
+      "retrieved": "2026-12-03",
+      "how_checked": "Search-result excerpt: waste diversion from landfill increased from 40% in 2023 to 60% in 2024 (project-related statement)."
+    },
+    {
+      "id": "S10",
+      "name": "Power Generation, Transmission and Distribution 2026 (Chambers practice guide)",
+      "publisher": "Chambers and Partners (law-firm guide: SECONDARY)",
+      "type": "secondary",
+      "year": 2026,
+      "url": "https://gpg-pdf.chambers.com/power-generation-transmission-and-distribution-2026/361/",
+      "retrieved": "2026-12-03",
+      "how_checked": "Search-result excerpt reports a July 2026 DEWA fuel surcharge of 6 fils/kWh. Secondary source: not accepted as a verified value."
+    },
+    {
+      "id": "S11",
+      "name": "Dubai Municipality Sustainability Report 2024",
+      "publisher": "Dubai Municipality (official)",
+      "type": "official_lead",
+      "year": 2024,
+      "url": "https://www.dm.gov.ae/wp-content/uploads/2026/01/Sustainability-Report-2024.pdf",
+      "retrieved": "2026-12-03",
+      "how_checked": "Lead only: found by search, not read. Team should review it for waste and recycling statistics."
+    },
+    {
+      "id": "S12",
+      "name": "GreenVenture UAE Sustainability & Business Reference Fact Sheet (team-compiled, version 2)",
+      "publisher": "GreenVenture team (compiled; cites official sources)",
+      "type": "team_compiled",
+      "year": 2026,
+      "url": "data/original/GreenVenture_UAE_Reference_Fact_Sheet_TEAM.pdf",
+      "retrieved": "2026-12-03",
+      "how_checked": "Uploaded by the team (second version, read in full 2026-12-03). Values were NOT all re-checked: see each fact's status and limitations."
+    },
+    {
+      "id": "S13",
+      "name": "DEWA Emissions & Climate page (grid emission factor)",
+      "publisher": "Dubai Electricity and Water Authority (official)",
+      "type": "official",
+      "year": 2026,
+      "url": "https://www.dewa.gov.ae/en/about-us/sustainability/climate-change/emissions-mitigation-efforts",
+      "retrieved": "2026-12-03",
+      "how_checked": "Cited by the team sheet (0.3833 tCO2e/MWh, 2025 data). The page returned an error to the assistant's automated fetch on 2026-12-03, so it was NOT read."
+    },
+    {
+      "id": "S14",
+      "name": "Dubai Executive Council Resolution No. (58) of 2017 (waste disposal fees and fines)",
+      "publisher": "Government of Dubai (official legal text)",
+      "type": "official_legal",
+      "year": 2017,
+      "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2017/Executive%20Council%20Resolution%20No.%20(58)%20of%202017.html",
+      "retrieved": "2026-12-03",
+      "how_checked": "Fetched 2026-12-03 with a tool that summarises the page; figures read from Schedules 1-3 and 7. Fees are the 2020-onward rates (the resolution lists lower 2018 and 2019 rates). Not checked for later amendments."
+    },
+    {
+      "id": "S15",
+      "name": "UAE Federal Tax Authority: VAT",
+      "publisher": "UAE FTA (official)",
+      "type": "official",
+      "year": 2026,
+      "url": "https://tax.gov.ae/",
+      "retrieved": "2026-12-03",
+      "how_checked": "Cited by the team sheet; not opened by the assistant."
+    },
+    {
+      "id": "S16",
+      "name": "UAE Government Portal: Corporate Tax",
+      "publisher": "UAE Ministry of Finance / u.ae (official)",
+      "type": "official",
+      "year": 2026,
+      "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/corporate-tax",
+      "retrieved": "2026-12-03",
+      "how_checked": "Cited by the team sheet; not opened by the assistant."
+    },
+    {
+      "id": "S17",
+      "name": "MOCCAE Ministerial Resolution 380 of 2022, Dubai Executive Council Resolution 124 of 2023 and Dubai Municipality page on the final single-use plastic ban phase",
+      "publisher": "Dubai Municipality (official)",
+      "type": "official",
+      "year": 2025,
+      "url": "https://www.dm.gov.ae/dubai-to-enforce-final-phase-of-single-use-plastic-ban-from-2026/",
+      "retrieved": "2026-12-03",
+      "how_checked": "Cited by the team sheet; not opened by the assistant."
+    },
+    {
+      "id": "S18",
+      "name": "DEWA: Shams Dubai distributed solar programme",
+      "publisher": "DEWA (official)",
+      "type": "official",
+      "year": 2026,
+      "url": "https://www.dewa.gov.ae/en/consumer/solar-community/shams-dubai",
+      "retrieved": "2026-12-03",
+      "how_checked": "Cited by team sheet v2; not opened by the assistant."
+    },
+    {
+      "id": "S19",
+      "name": "Dubai Municipality: Al Sa'fat Dubai Green Building System",
+      "publisher": "Dubai Municipality (official)",
+      "type": "official",
+      "year": 2023,
+      "url": "https://www.dm.gov.ae/",
+      "retrieved": "2026-12-03",
+      "how_checked": "Cited by team sheet v2 (home page only; no specific page given); not opened by the assistant."
+    },
+    {
+      "id": "S20",
+      "name": "Climatiq open emission factor database and UK DEFRA GHG conversion factors",
+      "publisher": "Climatiq / UK DEFRA",
+      "type": "secondary",
+      "year": 2025,
+      "url": "https://www.climatiq.io/",
+      "retrieved": "2026-12-03",
+      "how_checked": "Cited by team sheet v2 as (DEFRA / Climatiq, 2025) and (Climatiq, 2026); no exact dataset, table or row is given. Not opened by the assistant."
+    },
+    {
+      "id": "S21",
+      "name": "NASA POWER: solar and meteorological data (Dubai 25.20N, 55.27E)",
+      "publisher": "NASA",
+      "type": "official",
+      "year": 2026,
+      "url": "https://power.larc.nasa.gov/",
+      "retrieved": "2026-12-03",
+      "how_checked": "Cited by team sheet v2; not opened by the assistant."
+    },
+    {
+      "id": "S22",
+      "name": "Open-Meteo: weather and historical climate API",
+      "publisher": "Open-Meteo",
+      "type": "secondary",
+      "year": 2026,
+      "url": "https://open-meteo.com/",
+      "retrieved": "2026-12-03",
+      "how_checked": "Cited by team sheet v2; not opened by the assistant."
+    },
+    {
+      "id": "S23",
+      "name": "World Bank Open Data: UAE indicators",
+      "publisher": "World Bank",
+      "type": "official",
+      "year": 2026,
+      "url": "https://data.worldbank.org/",
+      "retrieved": "2026-12-03",
+      "how_checked": "Listed by team sheet v2 as a dynamic API source; no values stored."
+    },
+    {
+      "id": "S24",
+      "name": "Dubai Municipality Green Guidelines (vehicle wash water)",
+      "publisher": "Dubai Municipality (official)",
+      "type": "official",
+      "year": null,
+      "url": "",
+      "retrieved": "2026-12-03",
+      "how_checked": "Cited by team sheet v2 as 'DM Green Guidelines' with no URL; document not identified or opened."
+    }
+  ]
+}
