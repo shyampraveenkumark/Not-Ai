@@ -1,0 +1,27 @@
+# GreenVenture: install with   pip install -r requirements.txt   (Python 3.12 recommended)
+# Versions are minimums. After the first successful install run `pip freeze` and pin them for the whole team.
+
+# --- agent orchestration and LLM ---
+langgraph>=0.2.60
+langgraph-cli[inmem]>=0.1.60     # `langgraph dev` (LangGraph Studio)
+langchain>=0.3
+langchain-core>=0.3
+langchain-groq>=0.2              # main LLM (Groq)
+langchain-google-genai>=2.0      # optional backup LLM (Gemini); only used if GOOGLE_API_KEY is set
+langsmith>=0.2                   # optional tracing
+
+# --- data validation, config, web ---
+pydantic>=2.5
+python-dotenv>=1.0
+requests>=2.31
+
+# --- voice and interface ---
+edge-tts>=6.1                    # text-to-speech (online Microsoft Edge voices)
+gradio>=4.44
+streamlit>=1.40                  # second interface: streamlit run ui/streamlit_app.py
+faster-whisper==1.2.1            # local speech-to-text (downloads a model on first use)
+av==18.1.0                       # keep: av 19 breaks faster-whisper 1.2.1
+
+# --- documents and tests ---
+reportlab>=4.0                   # builds the PDF fact sheet
+pytest>=8.0

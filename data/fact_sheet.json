@@ -1,0 +1,2075 @@
+{
+  "meta": {
+    "title": "GreenVenture UAE Fact Sheet",
+    "version": "0.4",
+    "last_reviewed": "2026-12-04",
+    "default_geography": "UAE (Dubai-focused)",
+    "policy": "A numeric value is filled in only if it comes from an official source or from the team's reference sheet that cites one. Anything else is null. The status says how well each value was confirmed; Search-result excerpts and fetch summaries are noted in sources.json (how_checked). The team must open each original and save a copy in data/original/ before presenting a figure as current.",
+    "geography_warning": "Dubai (DEWA) tariffs and emission factors are NOT UAE-wide. Other emirates (SEWA, ADDC, etc.) have different tariffs.",
+    "status_values": {
+      "verified_official_snippet": "seen in an official page excerpt, original not yet archived",
+      "verified_official_legal_snippet": "seen in an official legal text excerpt",
+      "needs_verification": "candidate value exists but is NOT confirmed",
+      "unknown_not_sourced": "no verified value",
+      "verified_team_sheet": "value taken from the team's own reference sheet (source S12), which cites an official page; the original page was not independently opened. Usable, but confirm and archive the original.",
+      "verified_official": "read in the official document itself"
+    },
+    "changes_v0_3": "Updated from team sheet v2: added residential water tiers, meter charges, fuel/transport/material emission factors, solar/climate ranges, car-wash water ranges, Al Sa'fat and Shams Dubai; set the van factor to 0.249; added explicit null for non-Dubai grid. Ranges are stored as separate _low/_high facts."
+  },
+  "facts": [
+    {
+      "id": "dewa_grid_ef_2020",
+      "topic": "electricity_emission_factor",
+      "name": "Dubai grid electricity emission factor (DEWA, 2020)",
+      "value": 0.4041,
+      "unit": "kg CO2e per kWh (same number as tCO2e/MWh)",
+      "geography": "Dubai (DEWA supply)",
+      "year": 2020,
+      "status": "verified_official_snippet",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "limitations": [
+        "2020 figure: older than the 2025 value",
+        "Applies to DEWA-supplied electricity in Dubai only, not to the whole UAE"
+      ],
+      "notes": "Older figure; used only if the 2025 factor is removed.",
+      "tags": [
+        "electricity",
+        "emission factor",
+        "grid",
+        "carbon",
+        "energy",
+        "dubai",
+        "dewa"
+      ]
+    },
+    {
+      "id": "dewa_grid_ef_2025",
+      "topic": "electricity_emission_factor",
+      "name": "Dubai grid electricity emission factor (DEWA, 2025)",
+      "value": 0.3833,
+      "unit": "kg CO2e per kWh (same number as tCO2e/MWh)",
+      "geography": "Dubai (DEWA supply)",
+      "year": 2025,
+      "status": "verified_official",
+      "source_ids": [
+        "S3",
+        "S13",
+        "S12"
+      ],
+      "limitations": [
+        "Dubai (DEWA-supplied electricity) only; not for other emirates",
+        "Excludes water desalination intensity (per the team sheet)"
+      ],
+      "notes": "Confirmed 2026-12-04 in the DEWA Sustainability Report 2025 text. Archive a copy in data/original/.",
+      "tags": [
+        "electricity",
+        "emission factor",
+        "grid",
+        "carbon",
+        "energy",
+        "dubai",
+        "dewa",
+        "2025"
+      ]
+    },
+    {
+      "id": "dewa_tariff_0_2000",
+      "topic": "electricity_tariff",
+      "name": "DEWA electricity slab tariff, 0-2,000 kWh per month",
+      "value": 0.23,
+      "unit": "AED per kWh",
+      "geography": "Dubai",
+      "year": null,
+      "status": "verified_official_snippet",
+      "source_ids": [
+        "S4"
+      ],
+      "limitations": [
+        "Excludes fuel surcharge, meter/service charges and VAT",
+        "Page labelled Residential/Commercial; the page is undated, so confirm it is current",
+        "Dubai tariff, not a UAE-wide tariff"
+      ],
+      "notes": "",
+      "tags": [
+        "electricity",
+        "tariff",
+        "dewa",
+        "cost",
+        "slab",
+        "dubai"
+      ]
+    },
+    {
+      "id": "dewa_tariff_2001_4000",
+      "topic": "electricity_tariff",
+      "name": "DEWA electricity slab tariff, 2,001-4,000 kWh per month",
+      "value": 0.28,
+      "unit": "AED per kWh",
+      "geography": "Dubai",
+      "year": null,
+      "status": "verified_official_snippet",
+      "source_ids": [
+        "S4"
+      ],
+      "limitations": [
+        "Excludes fuel surcharge, meter/service charges and VAT",
+        "Page labelled Residential/Commercial; the page is undated, so confirm it is current",
+        "Dubai tariff, not a UAE-wide tariff"
+      ],
+      "notes": "",
+      "tags": [
+        "electricity",
+        "tariff",
+        "dewa",
+        "cost",
+        "slab",
+        "dubai"
+      ]
+    },
+    {
+      "id": "dewa_tariff_4001_6000",
+      "topic": "electricity_tariff",
+      "name": "DEWA commercial and residential electricity slab 4,001-6,000 kWh/month",
+      "value": 0.32,
+      "unit": "AED per kWh",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S4"
+      ],
+      "limitations": [
+        "Dubai (DEWA) only, not UAE-wide",
+        "Before fuel surcharge, meter charge and 5% VAT",
+        "From the team reference sheet (S12); the cited official page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "Orange slab.",
+      "tags": [
+        "electricity",
+        "tariff",
+        "dubai",
+        "dewa",
+        "energy",
+        "cost"
+      ]
+    },
+    {
+      "id": "dewa_tariff_above_6000",
+      "topic": "electricity_tariff",
+      "name": "DEWA commercial and residential electricity slab over 6,000 kWh/month",
+      "value": 0.38,
+      "unit": "AED per kWh",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S4"
+      ],
+      "limitations": [
+        "Dubai (DEWA) only, not UAE-wide",
+        "Before fuel surcharge, meter charge and 5% VAT",
+        "From the team reference sheet (S12); the cited official page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "Red slab.",
+      "tags": [
+        "electricity",
+        "tariff",
+        "dubai",
+        "dewa",
+        "energy",
+        "cost"
+      ]
+    },
+    {
+      "id": "dewa_industrial_tariff_0_10000",
+      "topic": "electricity_tariff",
+      "name": "DEWA industrial electricity 0-10,000 kWh/month",
+      "value": 0.23,
+      "unit": "AED per kWh",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S4"
+      ],
+      "limitations": [
+        "Dubai (DEWA) only, not UAE-wide",
+        "Before fuel surcharge, meter charge and 5% VAT",
+        "Industrial accounts only",
+        "From the team reference sheet (S12); the cited official page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "electricity",
+        "tariff",
+        "dubai",
+        "dewa",
+        "energy",
+        "cost",
+        "industrial"
+      ]
+    },
+    {
+      "id": "dewa_industrial_tariff_above_10000",
+      "topic": "electricity_tariff",
+      "name": "DEWA industrial electricity over 10,000 kWh/month",
+      "value": 0.38,
+      "unit": "AED per kWh",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S4"
+      ],
+      "limitations": [
+        "Dubai (DEWA) only, not UAE-wide",
+        "Before fuel surcharge, meter charge and 5% VAT",
+        "Industrial accounts only",
+        "From the team reference sheet (S12); the cited official page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "electricity",
+        "tariff",
+        "dubai",
+        "dewa",
+        "energy",
+        "cost",
+        "industrial"
+      ]
+    },
+    {
+      "id": "dewa_ev_charging_ac",
+      "topic": "electricity_tariff",
+      "name": "DEWA public EV charging, AC",
+      "value": 0.64,
+      "unit": "AED per kWh",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S4"
+      ],
+      "limitations": [
+        "Before 5% VAT",
+        "From the team reference sheet (S12); the cited official page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "Relevant to electric vehicles and delivery fleets.",
+      "tags": [
+        "electricity",
+        "ev",
+        "charging",
+        "transport",
+        "tariff",
+        "dubai"
+      ]
+    },
+    {
+      "id": "dewa_ev_charging_dc",
+      "topic": "electricity_tariff",
+      "name": "DEWA public EV charging, DC fast",
+      "value": 1.14,
+      "unit": "AED per kWh",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S4"
+      ],
+      "limitations": [
+        "Before 5% VAT",
+        "From the team reference sheet (S12); the cited official page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "Relevant to electric vehicles and delivery fleets.",
+      "tags": [
+        "electricity",
+        "ev",
+        "charging",
+        "transport",
+        "tariff",
+        "dubai"
+      ]
+    },
+    {
+      "id": "dewa_fuel_surcharge",
+      "topic": "electricity_tariff",
+      "name": "DEWA electricity fuel surcharge",
+      "value": 6,
+      "unit": "fils per kWh",
+      "geography": "Dubai",
+      "year": null,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S4"
+      ],
+      "limitations": [
+        "Dubai only",
+        "From the team reference sheet (S12); the cited official page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "The team sheet lists AED 0.060 per kWh.",
+      "tags": [
+        "electricity",
+        "tariff",
+        "surcharge",
+        "dewa",
+        "cost",
+        "dubai"
+      ]
+    },
+    {
+      "id": "dubai_water_industrial_0_10000",
+      "topic": "water_tariff",
+      "name": "Dubai industrial water tariff, 1-10,000 gallons per month",
+      "value": 3.5,
+      "unit": "fils per gallon",
+      "geography": "Dubai",
+      "year": 2011,
+      "status": "verified_official_legal_snippet",
+      "source_ids": [
+        "S5"
+      ],
+      "limitations": [
+        "INDUSTRIAL category only",
+        "2011 resolution: later changes not checked",
+        "Excludes fuel surcharge and sewerage fees"
+      ],
+      "notes": "",
+      "tags": [
+        "water",
+        "tariff",
+        "industrial",
+        "cost",
+        "dubai"
+      ]
+    },
+    {
+      "id": "dubai_water_industrial_10001_20000",
+      "topic": "water_tariff",
+      "name": "Dubai industrial water tariff, 10,001-20,000 gallons per month",
+      "value": 4.0,
+      "unit": "fils per gallon",
+      "geography": "Dubai",
+      "year": 2011,
+      "status": "verified_official_legal_snippet",
+      "source_ids": [
+        "S5"
+      ],
+      "limitations": [
+        "INDUSTRIAL category only",
+        "2011 resolution: later changes not checked",
+        "Excludes fuel surcharge and sewerage fees"
+      ],
+      "notes": "",
+      "tags": [
+        "water",
+        "tariff",
+        "industrial",
+        "cost",
+        "dubai"
+      ]
+    },
+    {
+      "id": "dubai_water_industrial_over_20000",
+      "topic": "water_tariff",
+      "name": "Dubai industrial water tariff, over 20,000 gallons per month",
+      "value": 4.6,
+      "unit": "fils per gallon",
+      "geography": "Dubai",
+      "year": 2011,
+      "status": "verified_official_legal_snippet",
+      "source_ids": [
+        "S5"
+      ],
+      "limitations": [
+        "INDUSTRIAL category only",
+        "2011 resolution: later changes not checked",
+        "Excludes fuel surcharge and sewerage fees"
+      ],
+      "notes": "",
+      "tags": [
+        "water",
+        "tariff",
+        "industrial",
+        "cost",
+        "dubai"
+      ]
+    },
+    {
+      "id": "dubai_water_commercial_0_45m3",
+      "topic": "water_tariff",
+      "name": "DEWA commercial and industrial water 0-45 m3/month",
+      "value": 7.7,
+      "unit": "AED per m3",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S4",
+        "S5"
+      ],
+      "limitations": [
+        "Dubai (DEWA) only",
+        "Before fuel surcharge, meter fee, sewerage charge and 5% VAT",
+        "From the team reference sheet (S12); the cited official page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "Arithmetic cross-check: equals the 2011 per-gallon tariff in the fact sheet converted at 1 m3 = 219.969 gallons (e.g. 3.5 fils x 219.969 = AED 7.70/m3), and the 45 m3 / 91 m3 limits equal 10,000 / 20,000 gallons. This shows the figures are consistent, not that the rate is current.",
+      "tags": [
+        "water",
+        "tariff",
+        "dubai",
+        "dewa",
+        "cost"
+      ]
+    },
+    {
+      "id": "dubai_water_commercial_45_91m3",
+      "topic": "water_tariff",
+      "name": "DEWA commercial and industrial water 45-91 m3/month",
+      "value": 8.8,
+      "unit": "AED per m3",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S4",
+        "S5"
+      ],
+      "limitations": [
+        "Dubai (DEWA) only",
+        "Before fuel surcharge, meter fee, sewerage charge and 5% VAT",
+        "From the team reference sheet (S12); the cited official page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "Arithmetic cross-check: equals the 2011 per-gallon tariff in the fact sheet converted at 1 m3 = 219.969 gallons (e.g. 3.5 fils x 219.969 = AED 7.70/m3), and the 45 m3 / 91 m3 limits equal 10,000 / 20,000 gallons. This shows the figures are consistent, not that the rate is current.",
+      "tags": [
+        "water",
+        "tariff",
+        "dubai",
+        "dewa",
+        "cost"
+      ]
+    },
+    {
+      "id": "dubai_water_commercial_over_91m3",
+      "topic": "water_tariff",
+      "name": "DEWA commercial and industrial water over 91 m3/month",
+      "value": 10.12,
+      "unit": "AED per m3",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S4",
+        "S5"
+      ],
+      "limitations": [
+        "Dubai (DEWA) only",
+        "Before fuel surcharge, meter fee, sewerage charge and 5% VAT",
+        "From the team reference sheet (S12); the cited official page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "Arithmetic cross-check: equals the 2011 per-gallon tariff in the fact sheet converted at 1 m3 = 219.969 gallons (e.g. 3.5 fils x 219.969 = AED 7.70/m3), and the 45 m3 / 91 m3 limits equal 10,000 / 20,000 gallons. This shows the figures are consistent, not that the rate is current.",
+      "tags": [
+        "water",
+        "tariff",
+        "dubai",
+        "dewa",
+        "cost"
+      ]
+    },
+    {
+      "id": "dubai_water_fuel_surcharge",
+      "topic": "water_tariff",
+      "name": "DEWA water fuel surcharge",
+      "value": 1.1,
+      "unit": "AED per m3",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S4"
+      ],
+      "limitations": [
+        "Dubai only",
+        "From the team reference sheet (S12); the cited official page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "water",
+        "tariff",
+        "dubai",
+        "dewa",
+        "cost"
+      ]
+    },
+    {
+      "id": "uae_vat_standard_rate",
+      "topic": "tax",
+      "name": "UAE standard VAT rate",
+      "value": 5,
+      "unit": "%",
+      "geography": "UAE (federal)",
+      "year": 2018,
+      "status": "verified_official_snippet",
+      "source_ids": [
+        "S6",
+        "S7"
+      ],
+      "limitations": [
+        "Standard rate only: zero-rated and exempt supplies exist",
+        "Applicability depends on VAT registration and the supply"
+      ],
+      "notes": "Introduced 1 January 2018.",
+      "tags": [
+        "vat",
+        "tax",
+        "uae",
+        "cost"
+      ]
+    },
+    {
+      "id": "uae_vat_registration_mandatory",
+      "topic": "tax",
+      "name": "UAE VAT mandatory registration threshold (annual turnover)",
+      "value": 375000,
+      "unit": "AED",
+      "geography": "UAE (federal)",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S15"
+      ],
+      "limitations": [
+        "From the team reference sheet (S12); the cited official page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "tax",
+        "vat",
+        "uae",
+        "federal",
+        "regulation"
+      ]
+    },
+    {
+      "id": "uae_vat_registration_voluntary",
+      "topic": "tax",
+      "name": "UAE VAT voluntary registration threshold (annual turnover)",
+      "value": 187500,
+      "unit": "AED",
+      "geography": "UAE (federal)",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S15"
+      ],
+      "limitations": [
+        "From the team reference sheet (S12); the cited official page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "tax",
+        "vat",
+        "uae",
+        "federal",
+        "regulation"
+      ]
+    },
+    {
+      "id": "uae_corporate_tax_zero_band",
+      "topic": "tax",
+      "name": "UAE corporate tax: 0% band (net profit up to)",
+      "value": 375000,
+      "unit": "AED per year",
+      "geography": "UAE (federal)",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S16"
+      ],
+      "limitations": [
+        "From the team reference sheet (S12); the cited official page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "Federal Decree-Law No. 47 of 2022.",
+      "tags": [
+        "tax",
+        "vat",
+        "uae",
+        "federal",
+        "regulation",
+        "corporate"
+      ]
+    },
+    {
+      "id": "uae_corporate_tax_rate_above",
+      "topic": "tax",
+      "name": "UAE corporate tax rate on net profit above the 0% band",
+      "value": 9,
+      "unit": "%",
+      "geography": "UAE (federal)",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S16"
+      ],
+      "limitations": [
+        "From the team reference sheet (S12); the cited official page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "tax",
+        "vat",
+        "uae",
+        "federal",
+        "regulation",
+        "corporate"
+      ]
+    },
+    {
+      "id": "single_use_products_ban",
+      "topic": "regulation",
+      "name": "Single-use products ban (bags, cutlery, cups, plates, straws, Styrofoam food containers)",
+      "value": "Full ban; final phase effective 1 Jan 2026",
+      "unit": "n/a",
+      "geography": "UAE and Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S17"
+      ],
+      "limitations": [
+        "From the team reference sheet (S12); the cited official page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "Relevant to packaging and takeaway businesses.",
+      "tags": [
+        "regulation",
+        "plastic",
+        "packaging",
+        "single-use",
+        "waste",
+        "environmental"
+      ]
+    },
+    {
+      "id": "dubai_waste_centre_capacity",
+      "topic": "waste",
+      "name": "Dubai Waste Management Centre design capacity",
+      "value": 5666,
+      "unit": "tonnes of municipal solid waste per day",
+      "geography": "Dubai",
+      "year": 2022,
+      "status": "verified_official_snippet",
+      "source_ids": [
+        "S8"
+      ],
+      "limitations": [
+        "Design capacity of one facility, NOT the waste generated by a business",
+        "Cannot be used as a per-business waste factor"
+      ],
+      "notes": "",
+      "tags": [
+        "waste",
+        "disposal",
+        "recycling",
+        "municipal",
+        "dubai"
+      ]
+    },
+    {
+      "id": "dubai_landfill_diversion_2024",
+      "topic": "waste",
+      "name": "Dubai landfill diversion rate (2024)",
+      "value": 60,
+      "unit": "%",
+      "geography": "Dubai",
+      "year": 2024,
+      "status": "verified_official_snippet",
+      "source_ids": [
+        "S9"
+      ],
+      "limitations": [
+        "The page attributes the rise (40% in 2023) to a Dubai Municipality project; methodology not reviewed",
+        "Citywide figure, not specific to any business"
+      ],
+      "notes": "See also the Dubai Municipality Sustainability Report 2024 (S11) for more waste data.",
+      "tags": [
+        "waste",
+        "recycling",
+        "landfill",
+        "diversion",
+        "dubai"
+      ]
+    },
+    {
+      "id": "dubai_waste_fee_general",
+      "topic": "waste_fee",
+      "name": "Dubai municipal (general) waste, landfilling",
+      "value": 100,
+      "unit": "AED per tonne",
+      "geography": "Dubai",
+      "year": 2017,
+      "status": "verified_official_legal_snippet",
+      "source_ids": [
+        "S14",
+        "S12"
+      ],
+      "limitations": [
+        "Dubai only: gate fee at the facility, excludes hauler transport fees",
+        "2020-onward rate from Resolution 58/2017; not checked for later amendments"
+      ],
+      "notes": "Mixed unsegregated waste.",
+      "tags": [
+        "waste",
+        "disposal",
+        "recycling",
+        "fee",
+        "dubai",
+        "municipality",
+        "cost"
+      ]
+    },
+    {
+      "id": "dubai_waste_fee_organic",
+      "topic": "waste_fee",
+      "name": "Dubai organic waste, treatment/composting",
+      "value": 50,
+      "unit": "AED per tonne",
+      "geography": "Dubai",
+      "year": 2017,
+      "status": "verified_official_legal_snippet",
+      "source_ids": [
+        "S14",
+        "S12"
+      ],
+      "limitations": [
+        "Dubai only: gate fee at the facility, excludes hauler transport fees",
+        "2020-onward rate from Resolution 58/2017; not checked for later amendments"
+      ],
+      "notes": "Needs clean source segregation.",
+      "tags": [
+        "waste",
+        "disposal",
+        "recycling",
+        "fee",
+        "dubai",
+        "municipality",
+        "cost",
+        "organic",
+        "compost"
+      ]
+    },
+    {
+      "id": "dubai_waste_fee_recyclables_clean",
+      "topic": "waste_fee",
+      "name": "Dubai recyclables free from organic waste, sorting stations",
+      "value": 30,
+      "unit": "AED per tonne",
+      "geography": "Dubai",
+      "year": 2017,
+      "status": "verified_official_legal_snippet",
+      "source_ids": [
+        "S14",
+        "S12"
+      ],
+      "limitations": [
+        "Dubai only: gate fee at the facility, excludes hauler transport fees",
+        "2020-onward rate from Resolution 58/2017; not checked for later amendments"
+      ],
+      "notes": "",
+      "tags": [
+        "waste",
+        "disposal",
+        "recycling",
+        "fee",
+        "dubai",
+        "municipality",
+        "cost",
+        "recyclable"
+      ]
+    },
+    {
+      "id": "dubai_waste_fee_recyclables_mixed",
+      "topic": "waste_fee",
+      "name": "Dubai recyclables mixed with organic waste, sorting stations",
+      "value": 50,
+      "unit": "AED per tonne",
+      "geography": "Dubai",
+      "year": 2017,
+      "status": "verified_official_legal_snippet",
+      "source_ids": [
+        "S14",
+        "S12"
+      ],
+      "limitations": [
+        "Dubai only: gate fee at the facility, excludes hauler transport fees",
+        "2020-onward rate from Resolution 58/2017; not checked for later amendments"
+      ],
+      "notes": "",
+      "tags": [
+        "waste",
+        "disposal",
+        "recycling",
+        "fee",
+        "dubai",
+        "municipality",
+        "cost",
+        "recyclable"
+      ]
+    },
+    {
+      "id": "dubai_waste_fee_cd_clean_landfill",
+      "topic": "waste_fee",
+      "name": "Dubai clean construction and demolition waste, landfilling",
+      "value": 20,
+      "unit": "AED per tonne",
+      "geography": "Dubai",
+      "year": 2017,
+      "status": "verified_official_legal_snippet",
+      "source_ids": [
+        "S14",
+        "S12"
+      ],
+      "limitations": [
+        "Dubai only: gate fee at the facility, excludes hauler transport fees",
+        "2020-onward rate from Resolution 58/2017; not checked for later amendments"
+      ],
+      "notes": "",
+      "tags": [
+        "waste",
+        "disposal",
+        "recycling",
+        "fee",
+        "dubai",
+        "municipality",
+        "cost",
+        "construction"
+      ]
+    },
+    {
+      "id": "dubai_waste_fee_weee",
+      "topic": "waste_fee",
+      "name": "Dubai electronic and electrical equipment waste (WEEE)",
+      "value": 300,
+      "unit": "AED per tonne",
+      "geography": "Dubai",
+      "year": 2017,
+      "status": "verified_official_legal_snippet",
+      "source_ids": [
+        "S14",
+        "S12"
+      ],
+      "limitations": [
+        "Dubai only: gate fee at the facility, excludes hauler transport fees",
+        "2020-onward rate from Resolution 58/2017; not checked for later amendments"
+      ],
+      "notes": "The team sheet adds that an online Waste Disposal Service permit is required (not checked).",
+      "tags": [
+        "waste",
+        "disposal",
+        "recycling",
+        "fee",
+        "dubai",
+        "municipality",
+        "cost",
+        "electronic",
+        "weee"
+      ]
+    },
+    {
+      "id": "dubai_waste_fee_hazardous_chemical",
+      "topic": "waste_fee",
+      "name": "Dubai hazardous waste, chemical treatment of liquids",
+      "value": 500,
+      "unit": "AED per tonne",
+      "geography": "Dubai",
+      "year": 2017,
+      "status": "verified_official_legal_snippet",
+      "source_ids": [
+        "S14",
+        "S12"
+      ],
+      "limitations": [
+        "Dubai only: gate fee at the facility, excludes hauler transport fees",
+        "2020-onward rate from Resolution 58/2017; not checked for later amendments"
+      ],
+      "notes": "",
+      "tags": [
+        "waste",
+        "disposal",
+        "recycling",
+        "fee",
+        "dubai",
+        "municipality",
+        "cost",
+        "hazardous",
+        "chemical"
+      ]
+    },
+    {
+      "id": "dubai_waste_fee_hazardous_stabilisation",
+      "topic": "waste_fee",
+      "name": "Dubai hazardous waste, physical stabilisation",
+      "value": 1000,
+      "unit": "AED per tonne",
+      "geography": "Dubai",
+      "year": 2017,
+      "status": "verified_official_legal_snippet",
+      "source_ids": [
+        "S14",
+        "S12"
+      ],
+      "limitations": [
+        "Dubai only: gate fee at the facility, excludes hauler transport fees",
+        "2020-onward rate from Resolution 58/2017; not checked for later amendments"
+      ],
+      "notes": "",
+      "tags": [
+        "waste",
+        "disposal",
+        "recycling",
+        "fee",
+        "dubai",
+        "municipality",
+        "cost",
+        "hazardous",
+        "chemical"
+      ]
+    },
+    {
+      "id": "dubai_waste_fee_cd_treatment",
+      "topic": "waste_fee",
+      "name": "Dubai concrete, asphalt and wood C&D waste, treatment plants",
+      "value": null,
+      "unit": "AED per tonne",
+      "geography": "Dubai",
+      "year": 2017,
+      "status": "needs_verification",
+      "source_ids": [
+        "S12",
+        "S14"
+      ],
+      "limitations": [
+        "The team sheet gives AED 2.00 per tonne, but this row was not legible in the official text the assistant could read",
+        "Not used"
+      ],
+      "notes": "Candidate value only.",
+      "tags": [
+        "waste",
+        "disposal",
+        "recycling",
+        "fee",
+        "dubai",
+        "municipality",
+        "cost",
+        "construction"
+      ],
+      "candidate_value": 2.0
+    },
+    {
+      "id": "dubai_fine_illegal_dumping_hazardous",
+      "topic": "waste_fee",
+      "name": "Dubai fine: hazardous waste dumped outside designated sites",
+      "value": 50000,
+      "unit": "AED",
+      "geography": "Dubai",
+      "year": 2017,
+      "status": "verified_official_legal_snippet",
+      "source_ids": [
+        "S14",
+        "S12"
+      ],
+      "limitations": [
+        "Repeat within one year doubles the fine, capped at AED 100,000",
+        "Not checked for later amendments"
+      ],
+      "notes": "",
+      "tags": [
+        "waste",
+        "disposal",
+        "recycling",
+        "fee",
+        "dubai",
+        "municipality",
+        "cost",
+        "fine",
+        "hazardous",
+        "regulation"
+      ]
+    },
+    {
+      "id": "dubai_fine_illegal_dumping_general",
+      "topic": "waste_fee",
+      "name": "Dubai fine: general waste dumped outside designated sites",
+      "value": 1000,
+      "unit": "AED",
+      "geography": "Dubai",
+      "year": 2017,
+      "status": "verified_official_legal_snippet",
+      "source_ids": [
+        "S14"
+      ],
+      "limitations": [
+        "Repeat within one year doubles the fine, capped at AED 100,000",
+        "Not in the team sheet: read from Schedule 7 of the official text",
+        "Not checked for later amendments"
+      ],
+      "notes": "",
+      "tags": [
+        "waste",
+        "disposal",
+        "recycling",
+        "fee",
+        "dubai",
+        "municipality",
+        "cost",
+        "fine",
+        "regulation"
+      ]
+    },
+    {
+      "id": "business_waste_per_activity",
+      "topic": "waste",
+      "name": "Waste generated per unit of business activity",
+      "value": null,
+      "unit": "kg per unit",
+      "geography": "UAE",
+      "year": null,
+      "status": "unknown_not_sourced",
+      "source_ids": [
+        "S11"
+      ],
+      "limitations": [],
+      "notes": "No verified benchmark yet. Ask the user for their own estimate.",
+      "tags": [
+        "waste",
+        "generation",
+        "business"
+      ]
+    },
+    {
+      "id": "water_supply_emission_factor",
+      "topic": "emission_factor",
+      "name": "Emission factor of desalinated water supply",
+      "value": null,
+      "unit": "kg CO2e per m3",
+      "geography": "UAE",
+      "year": null,
+      "status": "unknown_not_sourced",
+      "source_ids": [],
+      "limitations": [],
+      "notes": "Not sourced. Possible leads: DEWA sustainability reports, Climatiq database, peer-reviewed desalination studies (OpenAlex).",
+      "tags": [
+        "water",
+        "emission factor",
+        "carbon",
+        "desalination"
+      ]
+    },
+    {
+      "id": "waste_disposal_emission_factor",
+      "topic": "emission_factor",
+      "name": "Emission factor of waste disposal / recycling",
+      "value": null,
+      "unit": "kg CO2e per kg waste",
+      "geography": "UAE",
+      "year": null,
+      "status": "unknown_not_sourced",
+      "source_ids": [],
+      "limitations": [],
+      "notes": "Not sourced. Possible leads: Dubai Municipality reports, Climatiq, national inventories.",
+      "tags": [
+        "waste",
+        "emission factor",
+        "carbon",
+        "disposal",
+        "recycling"
+      ]
+    },
+    {
+      "id": "transport_emission_factor_van",
+      "topic": "emission_factor",
+      "name": "Light commercial van, diesel, average laden (Scope 1)",
+      "value": 0.249,
+      "unit": "kg CO2e per km",
+      "geography": "UAE / global benchmark",
+      "year": 2025,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S20"
+      ],
+      "limitations": [
+        "Scope 1 factor from the team sheet, which cites DEFRA/Climatiq 2025 without naming the dataset row, so the exact basis (fuel blend, year) is unconfirmed.",
+        "Distance-based fallback for when fuel receipts are unavailable. Varies with payload and air conditioning load. Do not apply to petrol cars, trucks or electric vehicles.",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "The app multiplies this by monthly kilometres, so it assumes a diesel light van.",
+      "tags": [
+        "transport",
+        "vehicle",
+        "van",
+        "diesel",
+        "emission factor",
+        "carbon",
+        "fuel",
+        "km",
+        "delivery"
+      ]
+    },
+    {
+      "id": "packaging_material_factors",
+      "topic": "materials",
+      "name": "Embodied emissions of packaging and materials",
+      "value": null,
+      "unit": "kg CO2e per kg material",
+      "geography": "Global",
+      "year": null,
+      "status": "unknown_not_sourced",
+      "source_ids": [
+        "S12",
+        "S20"
+      ],
+      "limitations": [],
+      "notes": "No single figure for 'packaging'. Use the specific emission_factor_* material facts (HDPE/LDPE, cardboard, aluminium) when the material and weight are known.",
+      "tags": [
+        "materials",
+        "packaging",
+        "embodied",
+        "carbon",
+        "plastic"
+      ]
+    },
+    {
+      "id": "cleaning_chemicals_footprint",
+      "topic": "materials",
+      "name": "Footprint of cleaning chemicals and their wastewater",
+      "value": null,
+      "unit": "various",
+      "geography": "UAE",
+      "year": null,
+      "status": "unknown_not_sourced",
+      "source_ids": [],
+      "limitations": [],
+      "notes": "Not sourced.",
+      "tags": [
+        "materials",
+        "chemicals",
+        "cleaning",
+        "detergent",
+        "wash",
+        "car wash"
+      ]
+    },
+    {
+      "id": "car_wash_water_per_wash",
+      "topic": "water",
+      "name": "Water used per vehicle wash (conventional vs recycling)",
+      "value": null,
+      "unit": "litres per wash",
+      "geography": "UAE",
+      "year": null,
+      "status": "unknown_not_sourced",
+      "source_ids": [
+        "S12",
+        "S24"
+      ],
+      "limitations": [],
+      "notes": "No single figure: use the six car_wash_water_* range facts, and ask the user for the equipment datasheet.",
+      "tags": [
+        "water",
+        "car wash",
+        "wash",
+        "recycling",
+        "consumption"
+      ]
+    },
+    {
+      "id": "operating_cost_benchmarks",
+      "topic": "business_costs",
+      "name": "Commercial rent, labour and other operating-cost benchmarks",
+      "value": null,
+      "unit": "AED per month",
+      "geography": "UAE",
+      "year": null,
+      "status": "unknown_not_sourced",
+      "source_ids": [
+        "S12"
+      ],
+      "limitations": [],
+      "notes": "The team sheet states commercial rent, fit-out, staffing, visas and licensing are user-supplied, because they depend on mainland vs free zone, zoning, floor area, headcount and package. Costs must come from the user or from quotes.",
+      "tags": [
+        "cost",
+        "rent",
+        "labour",
+        "benchmark",
+        "operating",
+        "business"
+      ]
+    },
+    {
+      "id": "environmental_regulations",
+      "topic": "regulation",
+      "name": "Environmental regulations relevant to small businesses",
+      "value": null,
+      "unit": "n/a",
+      "geography": "UAE / Dubai",
+      "year": null,
+      "status": "unknown_not_sourced",
+      "source_ids": [
+        "S12",
+        "S11"
+      ],
+      "limitations": [],
+      "notes": "Specific rules are now separate facts (single-use ban, Al Sa'fat, Shams Dubai, waste fees, tax). This general entry stays null.",
+      "tags": [
+        "regulation",
+        "law",
+        "environment",
+        "compliance",
+        "permit"
+      ]
+    },
+    {
+      "id": "dubai_water_residential_0_27m3",
+      "topic": "water_tariff",
+      "name": "DEWA residential water 0-27 m3/month",
+      "value": 7.7,
+      "unit": "AED per m3",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S4"
+      ],
+      "limitations": [
+        "Dubai (DEWA) only",
+        "Residential accounts only",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "water",
+        "tariff",
+        "dubai",
+        "dewa",
+        "residential"
+      ]
+    },
+    {
+      "id": "dubai_water_residential_27_54m3",
+      "topic": "water_tariff",
+      "name": "DEWA residential water 27-54 m3/month",
+      "value": 8.8,
+      "unit": "AED per m3",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S4"
+      ],
+      "limitations": [
+        "Dubai (DEWA) only",
+        "Residential accounts only",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "water",
+        "tariff",
+        "dubai",
+        "dewa",
+        "residential"
+      ]
+    },
+    {
+      "id": "dubai_water_residential_over_54m3",
+      "topic": "water_tariff",
+      "name": "DEWA residential water over 54 m3/month",
+      "value": 10.12,
+      "unit": "AED per m3",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S4"
+      ],
+      "limitations": [
+        "Dubai (DEWA) only",
+        "Residential accounts only",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "water",
+        "tariff",
+        "dubai",
+        "dewa",
+        "residential"
+      ]
+    },
+    {
+      "id": "dewa_electricity_meter_charge_low",
+      "topic": "electricity_tariff",
+      "name": "DEWA electricity meter charge, lower end of range",
+      "value": 5,
+      "unit": "AED per month",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S4"
+      ],
+      "limitations": [
+        "The sheet gives AED 5-35 per month; the amount depends on the meter, which the sheet does not specify",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "electricity",
+        "dewa",
+        "meter",
+        "cost"
+      ]
+    },
+    {
+      "id": "dewa_electricity_meter_charge_high",
+      "topic": "electricity_tariff",
+      "name": "DEWA electricity meter charge, upper end of range",
+      "value": 35,
+      "unit": "AED per month",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S4"
+      ],
+      "limitations": [
+        "The sheet gives AED 5-35 per month; the amount depends on the meter, which the sheet does not specify",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "electricity",
+        "dewa",
+        "meter",
+        "cost"
+      ]
+    },
+    {
+      "id": "dewa_water_meter_fee_low",
+      "topic": "water_tariff",
+      "name": "DEWA water meter fee, lower end of range",
+      "value": 5,
+      "unit": "AED per month",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S4"
+      ],
+      "limitations": [
+        "The sheet gives AED 5-7 per month for commercial and industrial water accounts",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "water",
+        "dewa",
+        "meter",
+        "cost"
+      ]
+    },
+    {
+      "id": "dewa_water_meter_fee_high",
+      "topic": "water_tariff",
+      "name": "DEWA water meter fee, upper end of range",
+      "value": 7,
+      "unit": "AED per month",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S4"
+      ],
+      "limitations": [
+        "The sheet gives AED 5-7 per month for commercial and industrial water accounts",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "water",
+        "dewa",
+        "meter",
+        "cost"
+      ]
+    },
+    {
+      "id": "uae_non_dubai_grid_ef",
+      "topic": "electricity_emission_factor",
+      "name": "Grid emission factor outside Dubai (Abu Dhabi, Northern Emirates)",
+      "value": null,
+      "unit": "kg CO2e per kWh",
+      "geography": "UAE excluding Dubai",
+      "year": null,
+      "status": "unknown_not_sourced",
+      "source_ids": [
+        "S12"
+      ],
+      "limitations": [
+        "Do not substitute the DEWA factor for EWEC or EtihadWE accounts without telling the user."
+      ],
+      "notes": "The team sheet lists this as null (unverified).",
+      "tags": [
+        "electricity",
+        "emission factor",
+        "grid",
+        "abu dhabi",
+        "sharjah",
+        "northern emirates"
+      ]
+    },
+    {
+      "id": "solar_shams_dubai_net_metering",
+      "topic": "regulation",
+      "name": "Shams Dubai distributed solar: net metering",
+      "value": "Net metering allowed, capped at connected load; commercial and industrial rooftop PV can offset DEWA consumption",
+      "unit": "n/a",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S18"
+      ],
+      "limitations": [
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "solar",
+        "net metering",
+        "shams dubai",
+        "rooftop",
+        "energy",
+        "regulation"
+      ]
+    },
+    {
+      "id": "dubai_green_building_alsafat",
+      "topic": "regulation",
+      "name": "Dubai Green Building Regulations (Al Sa'fat)",
+      "value": "Mandatory compliance; Silver, Gold or Platinum tiers; sets minimum water-saving fixture flow rates, HVAC efficiency and thermal insulation",
+      "unit": "n/a",
+      "geography": "Dubai",
+      "year": 2023,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S19"
+      ],
+      "limitations": [
+        "The sheet cites only the Dubai Municipality home page for this item",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "green building",
+        "regulation",
+        "hvac",
+        "water",
+        "insulation",
+        "environmental",
+        "compliance"
+      ]
+    },
+    {
+      "id": "emission_factor_diesel_litre",
+      "topic": "emission_factor",
+      "name": "Commercial diesel fuel (Scope 1, well-to-tank excluded)",
+      "value": 2.68,
+      "unit": "kg CO2e per litre",
+      "geography": "UAE / global benchmark",
+      "year": 2025,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S20"
+      ],
+      "limitations": [
+        "Scope 1 factor from the team sheet, which cites DEFRA/Climatiq 2025 without naming the dataset row, so the exact basis (fuel blend, year) is unconfirmed.",
+        "Needs the litres of diesel used per month. Applies to vans, trucks and diesel generators.",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "diesel",
+        "fuel",
+        "generator",
+        "transport",
+        "emission factor",
+        "carbon",
+        "scope 1"
+      ]
+    },
+    {
+      "id": "emission_factor_petrol_litre",
+      "topic": "emission_factor",
+      "name": "Commercial petrol/gasoline (Scope 1, tailpipe)",
+      "value": 2.31,
+      "unit": "kg CO2e per litre",
+      "geography": "UAE / global benchmark",
+      "year": 2025,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S20"
+      ],
+      "limitations": [
+        "Scope 1 factor from the team sheet, which cites DEFRA/Climatiq 2025 without naming the dataset row, so the exact basis (fuel blend, year) is unconfirmed.",
+        "Needs the litres of petrol used per month.",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "petrol",
+        "gasoline",
+        "fuel",
+        "transport",
+        "emission factor",
+        "carbon",
+        "scope 1"
+      ]
+    },
+    {
+      "id": "emission_factor_electric_van_dubai",
+      "topic": "emission_factor",
+      "name": "Electric delivery van charged on the Dubai grid (Scope 2)",
+      "value": 0.077,
+      "unit": "kg CO2e per km",
+      "geography": "Dubai",
+      "year": 2025,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S13",
+        "S20"
+      ],
+      "limitations": [
+        "Computed by the sheet from 0.20 kWh/km at 0.3833 kg CO2e/kWh",
+        "Excludes battery manufacturing (embodied carbon)",
+        "Dubai grid only",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "Arithmetic check: 0.20 x 0.3833 = 0.0767, which rounds to 0.077.",
+      "tags": [
+        "transport",
+        "electric",
+        "ev",
+        "van",
+        "delivery",
+        "emission factor",
+        "carbon",
+        "scope 2"
+      ]
+    },
+    {
+      "id": "emission_factor_hdpe_ldpe_low",
+      "topic": "materials",
+      "name": "Virgin HDPE/LDPE plastic, lower end of range (cradle-to-gate)",
+      "value": 1.93,
+      "unit": "kg CO2e per kg",
+      "geography": "Global",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S20"
+      ],
+      "limitations": [
+        "The sheet gives 1.93-2.15 kg CO2e/kg; no rule for choosing a point within the range",
+        "Packaging bottles, liners and wraps; subject to UAE single-use restrictions",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "plastic",
+        "hdpe",
+        "ldpe",
+        "packaging",
+        "materials",
+        "embodied",
+        "carbon",
+        "scope 3"
+      ]
+    },
+    {
+      "id": "emission_factor_hdpe_ldpe_high",
+      "topic": "materials",
+      "name": "Virgin HDPE/LDPE plastic, upper end of range (cradle-to-gate)",
+      "value": 2.15,
+      "unit": "kg CO2e per kg",
+      "geography": "Global",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S20"
+      ],
+      "limitations": [
+        "The sheet gives 1.93-2.15 kg CO2e/kg; no rule for choosing a point within the range",
+        "Packaging bottles, liners and wraps; subject to UAE single-use restrictions",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "plastic",
+        "hdpe",
+        "ldpe",
+        "packaging",
+        "materials",
+        "embodied",
+        "carbon",
+        "scope 3"
+      ]
+    },
+    {
+      "id": "emission_factor_cardboard_recycled",
+      "topic": "materials",
+      "name": "Corrugated cardboard, recycled (cradle-to-gate)",
+      "value": 0.72,
+      "unit": "kg CO2e per kg",
+      "geography": "Global",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S20",
+        "S14"
+      ],
+      "limitations": [
+        "Recyclable at Dubai Municipality sorting stations (AED 30/tonne gate fee) only if dry and free of food residue",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "cardboard",
+        "paper",
+        "packaging",
+        "materials",
+        "recycled",
+        "embodied",
+        "carbon",
+        "scope 3"
+      ]
+    },
+    {
+      "id": "emission_factor_aluminium_primary",
+      "topic": "materials",
+      "name": "Primary aluminium can/sheet (global average, cradle-to-gate)",
+      "value": 8.14,
+      "unit": "kg CO2e per kg",
+      "geography": "Global",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S20"
+      ],
+      "limitations": [
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "aluminium",
+        "aluminum",
+        "can",
+        "metal",
+        "materials",
+        "embodied",
+        "carbon",
+        "scope 3"
+      ]
+    },
+    {
+      "id": "emission_factor_aluminium_recycled",
+      "topic": "materials",
+      "name": "Aluminium, 100% recycled (cradle-to-gate)",
+      "value": 0.58,
+      "unit": "kg CO2e per kg",
+      "geography": "Global",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S20"
+      ],
+      "limitations": [
+        "The sheet gives this as approximate (about 0.58)",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "aluminium",
+        "aluminum",
+        "recycled",
+        "metal",
+        "materials",
+        "embodied",
+        "carbon",
+        "scope 3"
+      ]
+    },
+    {
+      "id": "dubai_ghi_low",
+      "topic": "climate",
+      "name": "Dubai global horizontal irradiance, lower end",
+      "value": 5.75,
+      "unit": "kWh per m2 per day",
+      "geography": "Dubai (25.20N, 55.27E)",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S21"
+      ],
+      "limitations": [
+        "Range given as 5.75-6.10 kWh/m2/day; summer dust soiling needs bi-weekly panel cleaning",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "solar",
+        "irradiance",
+        "ghi",
+        "pv",
+        "dubai",
+        "energy"
+      ]
+    },
+    {
+      "id": "dubai_ghi_high",
+      "topic": "climate",
+      "name": "Dubai global horizontal irradiance, upper end",
+      "value": 6.1,
+      "unit": "kWh per m2 per day",
+      "geography": "Dubai (25.20N, 55.27E)",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S21"
+      ],
+      "limitations": [
+        "Range given as 5.75-6.10 kWh/m2/day; summer dust soiling needs bi-weekly panel cleaning",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "solar",
+        "irradiance",
+        "ghi",
+        "pv",
+        "dubai",
+        "energy"
+      ]
+    },
+    {
+      "id": "dubai_ghi_annual",
+      "topic": "climate",
+      "name": "Dubai global horizontal irradiance, annual",
+      "value": 2150,
+      "unit": "kWh per m2 per year",
+      "geography": "Dubai (25.20N, 55.27E)",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S21"
+      ],
+      "limitations": [
+        "The sheet writes this as approximately 2,150",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "solar",
+        "irradiance",
+        "ghi",
+        "pv",
+        "dubai",
+        "energy"
+      ]
+    },
+    {
+      "id": "dubai_temperature_ranges",
+      "topic": "climate",
+      "name": "Dubai ambient temperature by season",
+      "value": "Peak 38-46 C (May-Sep); mild 18-28 C (Nov-Mar)",
+      "unit": "n/a",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S22"
+      ],
+      "limitations": [
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "temperature",
+        "climate",
+        "hvac",
+        "cooling",
+        "dubai"
+      ]
+    },
+    {
+      "id": "dubai_hvac_share_low",
+      "topic": "climate",
+      "name": "HVAC cooling share of commercial building electricity, lower end",
+      "value": 45,
+      "unit": "%",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S22"
+      ],
+      "limitations": [
+        "Range given as 45-60%; the sheet does not say which building types or what year this describes",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "hvac",
+        "cooling",
+        "energy",
+        "electricity",
+        "commercial",
+        "building"
+      ]
+    },
+    {
+      "id": "dubai_hvac_share_high",
+      "topic": "climate",
+      "name": "HVAC cooling share of commercial building electricity, upper end",
+      "value": 60,
+      "unit": "%",
+      "geography": "Dubai",
+      "year": 2026,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S22"
+      ],
+      "limitations": [
+        "Range given as 45-60%; the sheet does not say which building types or what year this describes",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "hvac",
+        "cooling",
+        "energy",
+        "electricity",
+        "commercial",
+        "building"
+      ]
+    },
+    {
+      "id": "car_wash_water_standard_low",
+      "topic": "water",
+      "name": "Vehicle wash, standard method, lower end",
+      "value": 120,
+      "unit": "L per car",
+      "geography": "Dubai",
+      "year": null,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S24"
+      ],
+      "limitations": [
+        "Technical range for evaluating mobile or bay car washes; the exact figure needs the equipment specification",
+        "The source document is named only as 'DM Green Guidelines' with no link, and was not identified",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "water",
+        "car wash",
+        "wash",
+        "recycling",
+        "consumption",
+        "vehicle"
+      ]
+    },
+    {
+      "id": "car_wash_water_standard_high",
+      "topic": "water",
+      "name": "Vehicle wash, standard method, upper end",
+      "value": 180,
+      "unit": "L per car",
+      "geography": "Dubai",
+      "year": null,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S24"
+      ],
+      "limitations": [
+        "Technical range for evaluating mobile or bay car washes; the exact figure needs the equipment specification",
+        "The source document is named only as 'DM Green Guidelines' with no link, and was not identified",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "water",
+        "car wash",
+        "wash",
+        "recycling",
+        "consumption",
+        "vehicle"
+      ]
+    },
+    {
+      "id": "car_wash_water_closed_loop_low",
+      "topic": "water",
+      "name": "Vehicle wash, closed-loop recycling, lower end",
+      "value": 15,
+      "unit": "L per car",
+      "geography": "Dubai",
+      "year": null,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S24"
+      ],
+      "limitations": [
+        "Technical range for evaluating mobile or bay car washes; the exact figure needs the equipment specification",
+        "The source document is named only as 'DM Green Guidelines' with no link, and was not identified",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "water",
+        "car wash",
+        "wash",
+        "recycling",
+        "consumption",
+        "vehicle"
+      ]
+    },
+    {
+      "id": "car_wash_water_closed_loop_high",
+      "topic": "water",
+      "name": "Vehicle wash, closed-loop recycling, upper end",
+      "value": 30,
+      "unit": "L per car",
+      "geography": "Dubai",
+      "year": null,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S24"
+      ],
+      "limitations": [
+        "Technical range for evaluating mobile or bay car washes; the exact figure needs the equipment specification",
+        "The source document is named only as 'DM Green Guidelines' with no link, and was not identified",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "water",
+        "car wash",
+        "wash",
+        "recycling",
+        "consumption",
+        "vehicle"
+      ]
+    },
+    {
+      "id": "car_wash_water_waterless_low",
+      "topic": "water",
+      "name": "Vehicle wash, waterless or steam, lower end",
+      "value": 2,
+      "unit": "L per car",
+      "geography": "Dubai",
+      "year": null,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S24"
+      ],
+      "limitations": [
+        "Technical range for evaluating mobile or bay car washes; the exact figure needs the equipment specification",
+        "The source document is named only as 'DM Green Guidelines' with no link, and was not identified",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "water",
+        "car wash",
+        "wash",
+        "recycling",
+        "consumption",
+        "vehicle"
+      ]
+    },
+    {
+      "id": "car_wash_water_waterless_high",
+      "topic": "water",
+      "name": "Vehicle wash, waterless or steam, upper end",
+      "value": 5,
+      "unit": "L per car",
+      "geography": "Dubai",
+      "year": null,
+      "status": "verified_team_sheet",
+      "source_ids": [
+        "S12",
+        "S24"
+      ],
+      "limitations": [
+        "Technical range for evaluating mobile or bay car washes; the exact figure needs the equipment specification",
+        "The source document is named only as 'DM Green Guidelines' with no link, and was not identified",
+        "From the team reference sheet v2 (S12); the cited page was not independently opened, so confirm and archive it."
+      ],
+      "notes": "",
+      "tags": [
+        "water",
+        "car wash",
+        "wash",
+        "recycling",
+        "consumption",
+        "vehicle"
+      ]
+    }
+  ]
+}
